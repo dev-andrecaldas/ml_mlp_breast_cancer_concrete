@@ -21,7 +21,6 @@ Explorar, pré-processar, treinar, otimizar e avaliar Redes Neurais Artificiais 
 ## Estrutura do Repositório
 
 - `IAM_AVA03_Andrédasilva_BrianPaixão_LeandroGabriel.ipynb`: notebook principal contendo código em Python, gráficos, métricas e análises críticas das duas questões.
-- `requirements.txt`: lista de dependências Python utilizadas no ambiente virtual.
 - `.gitignore`: arquivos e diretórios ignorados pelo controle de versão (como `.venv/` e arquivos temporários).
 
 ## Escopo das Questões
