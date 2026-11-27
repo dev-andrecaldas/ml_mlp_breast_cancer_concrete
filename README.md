@@ -78,7 +78,7 @@ Explorar, pré-processar, treinar, otimizar e avaliar Redes Neurais Artificiais 
 
 3. Instale as dependências:
    ```bash
-   pip install -r requirements.txt
+   pip install numpy pandas scikit-learn matplotlib seaborn ipykernel xlrd openpyxl
    ```
 
 4. Abra o arquivo `IAM_AVA03_Andrédasilva_BrianPaixão_LeandroGabriel.ipynb` no VS Code ou Jupyter, selecione o kernel do `.venv` e execute todas as células (**Run All**).
